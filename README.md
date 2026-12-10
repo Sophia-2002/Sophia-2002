@@ -9,6 +9,8 @@ MSc Business Analytics (Operations & Risk Analysis), Alliance Manchester Busines
 BA Sociology, National Chengchi University (NCCU), Taiwan
 
 ## 🔍 What I work on
+### Featured project
+- **SQL & BI dashboards:** [Olist e-commerce analysis](https://github.com/Sophia-2002/olist-e-commerce-analysis): end-to-end analysis of 100K+ orders from a Brazilian marketplace, with data profiling, cleaning and quality checks in MySQL (CTEs, window functions) and a 5-page Power BI dashboard covering revenue growth, cohort retention, delivery vs reviews, seller concentration and the fulfilment funnel
 - **Financial risk & FinTech:** [Stablecoin depeg recovery](https://github.com/Sophia-2002/stablecoin-depeg-recovery): MSc dissertation predicting whether a stablecoin recovers quickly after a depeg event (135 events, 9 coins), using nested cross-validation, logistic regression vs random forest and robustness checks
 - **Optimisation & efficiency analysis:** [Supplier efficiency analysis](https://github.com/Sophia-2002/supplier-performance-dea): input-oriented BCC Data Envelopment Analysis to benchmark 12 suppliers, plus an interactive multi-objective LP (minimax reference point with gradient projection) to set improvement targets, implemented in Excel Solver and Python
 - **Machine learning & NLP:** [Ericsson patent forecasting](https://github.com/Sophia-2002/ericsson-patent-forecasting): predicting annual patent counts with decision trees, random forests and SHAP, plus TF-IDF and K-Means clustering of patent titles to track shifts in the technology mix
@@ -23,13 +25,7 @@ BA Sociology, National Chengchi University (NCCU), Taiwan
 - **Energy production planning:** linear programming in Excel Solver to optimise a power plant's fuel mix under emission and policy constraints
   
 ## 🛠️ Tools
-
 Python · R · Excel / Solver · Statistics · SQL  · Power BI  · Git
-
-## 📂 Coming soon
-sql-practice: SQL exercises and notes
-An end-to-end SQL analysis on a public dataset (Kaggle / ONS)
-A Power BI dashboard project
 
 ## 🌏 Languages
 English · Mandarin Chinese · Taiwanese
